@@ -10,6 +10,7 @@
 
 ### Features
 
+- feat: |部署| `wrangler.toml` 的 `DEFAULT_DOMAINS`/`DOMAINS` 新增 `trendradar.ai`（用于 xAI 注册临时邮箱通道，邮件经 Cloudflare Email Routing catch-all 转发至 `reg-mail` 接收器写入 D1）
 - feat: |Admin| 数据库页面新增 D1 存储容量展示，支持选择并保存 Free 或 Workers Paid 套餐，对比当前数据库大小和容量上限
 - feat: |用户系统| 用户中心新增发送邮件、与收件箱一致的可按绑定地址过滤的发件箱，以及地址管理凭证弹框；提供使用用户 JWT 的地址设置、发信权限申请、发信及发件箱 API
 
